@@ -29,9 +29,8 @@ add UI photo
 
 * Part 2:
 >* [ Initial Backlog](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/BackLog)
+>* [CRC Cards](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/CRC-Cards)
 >* User Interface Mock up and Storyboard Sequence
->* CRC Model
-
 
 
 

@@ -6,3 +6,5 @@ includes:
 * Backlog
 * TODO Board
 * Road Map
+* Team Capacity
+* My items

@@ -3,7 +3,7 @@
 ***
 
 ## **Project Description**
-we are creating a invite management system...
+We are creating an invite based event management system where users join event waiting lists through a mobile app and are selected using a lottery system. Organizers can create events, generate QR codes, manage registrations, and send notifications, while administrators oversee and moderate the platform.
 
 ## **Project Demo**
 

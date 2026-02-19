@@ -20,7 +20,7 @@ add UI photo
 | nandal| nandal3504| Shiven|
 
 ## **Meetings**
-add meetings here
+* [Meeting 1](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/Meeting-Minutes-1)
 
 ## **Project Milestones**
 

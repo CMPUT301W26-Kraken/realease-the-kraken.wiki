@@ -1,10 +1,4 @@
-## User
 
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Base class for users | |
-| Admin field is true if admin, false if not | |
-| Contains user profile data | |
 
 ## User Account
 
@@ -86,3 +80,68 @@
 | Encode event identifier into QR content (eventId, or deep link) | Event |
 | Decode scanned QR and resolve to the correct event | QRScannerService |
 | Support “View/Generate QR code for Event” screen | FirebaseRepository | 
+
+## QRScannerService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Use scanning library to read QR code | QRCodeTicket |
+| Decode scanned QR and resolve to the correct event | Firebase Repository |
+| Handle scan failures and invalid codes | | 
+
+## Notification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent a message: “invited”, “not selected”, “registration closed”, “spot opened”, etc | NotificationService |
+| Store read/unread state for “View Notifications” | Firebase Repository | UserAccount |
+| Link notification to an event and user | Event | 
+|| FirebaseRepository |
+
+
+## NotificationService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Create notifications for lottery results and status changes | Notification |
+| Deliver notifications via in-app inbox (and optionally push later) | Firebase Repository |
+| Support organizer-triggered “Create Notification for this Event” | Event |
+|| UserAccount| 
+
+
+## GeoLocationRule
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Define optional geolocation requirement for joining a waiting list | LocationService|
+| Validate device location against allowed region/radius (or “must be at rec centre”) | WaitingList |
+| Approve/deny join request + store reason if denied | Event |
+
+## LocationService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Get device location (with permission handling) | GeoLocationEule|
+| Provide current coordinates for verification | Android location APIs|
+
+## ImageStorageService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload organizer poster image| Event |
+| Store and retrieve poster URL for event pages| FirebaseRepository |
+| Replace/update poster image if organizer edits event| |
+
+
+## AdminDashboard
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| List users / view user profile (admin powers) | UserAccount|
+| Remove users or moderate events (if required by your design)| Profile |
+| View system-level info (optional) | FirebaseRepository |
+
+
+
+
+

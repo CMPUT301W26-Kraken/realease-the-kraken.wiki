@@ -143,5 +143,11 @@
 
 
 
+## FirebaseRepository
 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Read/write Events, WaitingLists, Invitations, Notifications, Profiles | |
+| Provide real-time updates to UI (listeners) | |
+| Centralize database paths and conversions (Firestore docs ↔ objects) | |
 

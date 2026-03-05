@@ -1,5 +1,5 @@
 # **Story Board**
-<img width="5054" height="3905" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" />
+<img width="5054" height="3905" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" width="5053"/>
 <img width="5054" height="3905" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" />
 
 

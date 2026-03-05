@@ -1,5 +1,7 @@
-# **Overall App Flow**
-<img width="1135" height="868" alt="image" src="https://github.com/user-attachments/assets/2710dd02-017b-4f04-b6e7-dc88c6346c57" />
+# **Story Board**
+<img width="5054" height="3905" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" />
+<img width="5054" height="3905" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" />
+
 
 # **Individual UI Mock Ups**
 Sign in - Create Account - Main Menu

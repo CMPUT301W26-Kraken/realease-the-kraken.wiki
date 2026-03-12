@@ -38,5 +38,5 @@ add UI photo
 >* [Updated CRC Cards](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/CRC-Cards)
 >* [Updated User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/User-Interface-Mock-up-and-Storyboard-Sequence)
 >* [UML Model](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/UML-Model)
->* [Javadoc]()
+>* [Javadoc](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/JavaDoc)
 

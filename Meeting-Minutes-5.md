@@ -8,7 +8,7 @@
 - [x] Max
 - [x] Shiven
 
-## **Planned work**
+## **Planned work (Before submission @March 13th, 5pm)**
 * Naval: 
 * Ethan: 
 * Alex: 

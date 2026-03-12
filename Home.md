@@ -37,6 +37,6 @@ add UI photo
 >* [ Half Way Backlog](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/BackLog)
 >* [Updated CRC Cards](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/CRC-Cards)
 >* [Updated User Interface Mock up and Storyboard Sequence](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/User-Interface-Mock-up-and-Storyboard-Sequence)
->* [UML Model]()
+>* [UML Model](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/UML-Model)
 >* [Javadoc]()
 

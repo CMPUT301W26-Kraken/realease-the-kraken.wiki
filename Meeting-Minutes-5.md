@@ -1,0 +1,17 @@
+# **Meeting Minutes 1 - February 12, 2026**
+
+## **Attendance**
+- [x] Alex
+- [x] Jake
+- [x] Ethan
+- [x] Naval
+- [x] Max
+- [x] Shiven
+
+## **Planned work**
+* Naval: 
+* Ethan: 
+* Alex: 
+* Shiven: 
+* Max:
+* Jake: 

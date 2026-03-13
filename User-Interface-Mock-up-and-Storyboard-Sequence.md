@@ -1,4 +1,8 @@
-# **Story Board**
+# **Updated Story Board for Halfway Point**
+<img width="1263" height="976" alt="image" src="https://github.com/user-attachments/assets/89cc7471-6ced-4e87-8755-b95660ae2be0" />
+
+
+# **Original Proposed Story Board**
 <img width="1263" height="976" alt="krakenStoryBoard" src="https://github.com/user-attachments/assets/8f0c42ed-1395-4309-a8d9-2f4259266dff" />
 
 

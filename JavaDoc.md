@@ -1,1 +1,1 @@
-# JavaDoc
+# JavaDoc [Link](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/tree/main/doc)

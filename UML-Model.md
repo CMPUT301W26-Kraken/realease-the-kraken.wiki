@@ -1,2 +1,2 @@
 ###  Add UML Photo 
-<img width="1449" height="1071" alt="image" src="https://github.com/user-attachments/assets/5c9205ed-86bf-41d4-85e4-ca690f6372b5" />
+<img width="12770" height="12641" alt="CMPUT 301 Part 3 UML" src="https://github.com/user-attachments/assets/605d9621-57c5-4ba1-bdb3-69a48274debc" />

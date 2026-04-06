@@ -9,9 +9,9 @@
 - [x] Shiven
 
 ## **Planned work (Before submission @March 13th, 5pm)**
-* Naval: 
-* Ethan: 
-* Alex: 
-* Shiven: 
-* Max:
-* Jake: 
+* Naval: geolocation
+* Ethan: lottery
+* Alex: qr code
+* Shiven: login fixs, and ui
+* Max: filtering
+* Jake: ui

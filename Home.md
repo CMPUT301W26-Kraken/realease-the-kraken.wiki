@@ -27,7 +27,7 @@ add UI photo
 * [Meeting 5](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/Meeting-Minutes-5)
 * [Meeting 6](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/Meeting-Minutes-6)
 * [Meeting 7](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/Meeting-Minutes-7)
-
+* [Meeting 8](https://github.com/CMPUT301W26-Kraken/realease-the-kraken/wiki/Meeting-Minutes-8)
 ## **Project Milestones**
 
 * Part 1:

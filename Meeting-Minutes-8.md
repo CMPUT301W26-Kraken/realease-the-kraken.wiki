@@ -9,17 +9,17 @@
 - [x] Shiven
 
 ## **Planned work**
-Jake - More UI, pick up some tickets
-Naval - admin work
+Jake - keep on working on carosel? UI refinements
+Naval - admin role
 Max - picking up some more tickets TBD
-Shiven - waiting list tickets ect. (small tickets)
+Shiven - continue to implement current tickets. Potentially work on accessablity features
 Alex - Comment interaction, private event fix, ui
 Ethan - Finish lottery stuff/integration as new changes are made
 
 ## **Results**
-Jake - added fragment to see user list, restructured buttons on event details
-Naval - working on uploading images for profile and events, and geolocation. Resolving issues for these in current meeting.
-Max - filter events by availability, keyword search
-Shiven - configuring login. Changing device id to firebase auth. More profile/login stuff
-Alex - QR code scan and invites to co orgs
+Jake - made image list for admin. Reworked event browse list to look better. Layed groundwork for carosel view
+Naval - geolocation,  admin role
+Max - Uploading/updating event posters, notifying entrants
+Shiven -  made notifications not read only. (accept/decline)
+Alex - Made private events, invite function to invite to event by email, comments have timestamps
 Ethan - Got drawing working w/ accepted and rejected

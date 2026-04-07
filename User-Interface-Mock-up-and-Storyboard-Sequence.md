@@ -1,5 +1,5 @@
 # **Final Story Board with Actual In-App UI Elements **
-<img width="5448" height="3819" alt="Frame 15" src="https://github.com/user-attachments/assets/98da0bed-c732-4c78-8563-3784638dc754" />
+<img width="1263" height="976" alt="Frame 15" src="https://github.com/user-attachments/assets/98da0bed-c732-4c78-8563-3784638dc754" />
 
 
 # **Updated Story Board for Halfway Point**

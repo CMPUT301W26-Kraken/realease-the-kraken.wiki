@@ -1,4 +1,4 @@
-# **Final Story Board with Actual In-App UI Elements **
+# **Final Story Board with Actual In-App UI Elements**
 <img width="1263" height="976" alt="Frame 15" src="https://github.com/user-attachments/assets/98da0bed-c732-4c78-8563-3784638dc754" />
 
 
